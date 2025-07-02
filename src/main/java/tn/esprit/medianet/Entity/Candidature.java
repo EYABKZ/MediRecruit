@@ -7,18 +7,18 @@ import java.util.Date;
 public class Candidature {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
+    private Long idCandidature;
 
     @Enumerated(EnumType.STRING)
     private Statut statut;
     private Date dateSoumission;
 
-    public Long getId() {
-        return id;
+    public Long getIdCandidature() {
+        return idCandidature;
     }
 
-    public void setId(Long id) {
-        this.id = id;
+    public void setIdCandidature(Long idCandidature) {
+        this.idCandidature = idCandidature;
     }
 
     public Statut getStatut() {

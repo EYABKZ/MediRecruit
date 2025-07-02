@@ -2,6 +2,9 @@ package tn.esprit.medianet.Entity;
 
 import jakarta.persistence.*;
 @Entity
+@Inheritance(strategy = InheritanceType.SINGLE_TABLE)
+@DiscriminatorColumn(name = "role_type", discriminatorType = DiscriminatorType.STRING)
+
 public class User {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
