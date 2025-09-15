@@ -1,5 +1,44 @@
-**/__pycache__/
-*.pyc
-.venv/
-.idea/
+# Java / Spring Boot
 target/
+*.iml
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+.mvn/
+.mvnw
+.mvnw.cmd
+
+# IntelliJ / Eclipse
+.idea/
+*.iws
+*.ipr
+*.bak
+*.swp
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Angular
+node_modules/
+dist/
+.angular/
+
+# Python (AiScoring)
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.env
+
+# Misc
+out/
