@@ -1,9 +1,6 @@
 package tn.esprit.medianet.Entity;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
+import jakarta.persistence.*;
 
 import java.util.Date;
 @Entity
@@ -65,4 +62,6 @@ public class Experience {
     private Date dateDebut;
     private Date dateFin;
     private String description;
+    @ManyToOne
+    private CV cv;
 }
